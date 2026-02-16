@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic-tak-toe Game</title>
+</head>
+<style>
+    .col{
+        height: 5rem;
+        width: 5rem;
+        border: 1px solid black;
+        margin: 2px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .row{
+        display: flex;
+          margin: 2px;
+          justify-content: center;
+          align-items: center;
+          
+
+    }
+</style>
+<body>
+    <h1>Welcome to Game</h1>
+    <div class="grid">
+        <div class="row">
+            <div id="0" onclick="handleClick(this)" class="col"></div>
+            <div id="1" onclick="handleClick(this)" class="col"></div>
+            <div id="2" onclick="handleClick(this)" class="col"></div>
+        </div>
+      <div class="row">
+             <div  id="3" onclick="handleClick(this)" class="col"></div>
+            <div  id="4" onclick="handleClick(this)" class="col"></div>
+            <div  id="5" onclick="handleClick(this)" class="col"></div>
+        </div>
+        <div class="row">
+             <div  id="6" onclick="handleClick(this)" class="col"></div>
+            <div  id="7" onclick="handleClick(this)" class="col"></div>
+            <div  id="8" onclick="handleClick(this)" class="col"></div>
+        </div>
+    </div>
+    <div id="dom">
+
+    </div>
+    <div id="result"></div>
+    
+</body>
+<script src="javas.js"></script>
+</html>
