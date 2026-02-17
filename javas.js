@@ -15,7 +15,6 @@
   (array[3]!=null && array[3] === array[4] && array[4] === array[5]) || 
   (array[6]!=null && array[6] === array[7] && array[7] === array[8])){
        result.innerText=`Congratulation ${currenrplayer} Won the Match`
-         replay();
      
 
 document.body.appendChild(btn);
@@ -24,7 +23,7 @@ document.body.appendChild(btn);
          }
          if(!array.some((e)=> e===null)){
             result.innerText="Game Draw"
-                   replay();
+
          }
    
          
@@ -45,15 +44,12 @@ document.body.appendChild(btn);
     function endGame(){
 
     }
-   const replay= function restartGame(){
+    function restartGame(){
                const btn = document.createElement("button");
 btn.innerText = "Restart Game";
 
-
 btn.addEventListener("click", () => {
-  console.log("click here")
-  location.reload();
+  alert("Button clicked");
   
 });
-document.body.appendChild(btn);
     }
